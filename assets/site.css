@@ -188,3 +188,8 @@ body{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvet
   .h-ways span{grid-row:auto;padding:0}
 }
 @media (prefers-reduced-motion:reduce){.h-card{transition:none}.h-phone.knock{animation:none}}
+
+/* App Store badge (official artwork, unmodified; 2026-12-09) */
+.appstore-badge{display:inline-block;line-height:0;border-radius:9px;margin:4px 0}
+.appstore-badge img{display:block;height:52px;width:auto}
+.appstore-badge:focus-visible{outline:2px solid var(--a1);outline-offset:4px}

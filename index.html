@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="apple-itunes-app" content="app-id=6833831199" />
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-SCX7QS1SBQ"></script>
 <script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-SCX7QS1SBQ');</script>
@@ -21,7 +22,7 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Dubtap", "alternateName": "Dubtap: What to Text Her", "url": "https://dubtap.app/", "applicationCategory": "LifestyleApplication", "operatingSystem": "iOS 14 or later", "description": "AI texting assistant for iPhone. Double-tap the back of your iPhone in any chat to get 3 replies and what her message means. No keyboard to install.", "image": "https://dubtap.app/assets/og.jpg", "screenshot": "https://dubtap.app/assets/reply.jpg", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free download. Subscription with 7-day free trial on the yearly plan."}, "publisher": {"@type": "Organization", "name": "Dubtap", "url": "https://dubtap.app/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Dubtap", "alternateName": "Dubtap: What to Text Her", "url": "https://dubtap.app/", "downloadUrl": "https://apps.apple.com/us/app/dubtap-what-to-text-her/id6833831199", "installUrl": "https://apps.apple.com/us/app/dubtap-what-to-text-her/id6833831199", "applicationCategory": "LifestyleApplication", "operatingSystem": "iOS 14 or later", "description": "AI texting assistant for iPhone. Double-tap the back of your iPhone in any chat to get 3 replies and what her message means. No keyboard to install.", "image": "https://dubtap.app/assets/og.jpg", "screenshot": "https://dubtap.app/assets/reply.jpg", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free download. Subscription with 7-day free trial on the yearly plan."}, "publisher": {"@type": "Organization", "name": "Dubtap", "url": "https://dubtap.app/"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Dubtap", "url": "https://dubtap.app/"}</script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -142,51 +143,35 @@
       max-width: 540px;
     }
 
-    /* Buttons & Inputs */
-    .waitlist-form {
+    /* App Store badge (official artwork, unmodified; clear space >= 1/4 badge height) */
+    .appstore-cta {
       display: flex;
-      align-items: stretch;
-      gap: 10px;
+      align-items: center;
+      gap: 16px;
       flex-wrap: wrap;
+      padding: 4px 0;
     }
 
-    .waitlist-input {
-      width: 236px;
-      height: 48px;
-      padding: 14px 16px;
-      font-size: 15px;
-      border-radius: 6px;
-      outline: none;
-      transition: border-color 160ms ease;
+    .appstore-badge {
+      display: inline-block;
+      line-height: 0;
+      border-radius: 9px;
+      transition: transform 120ms ease;
     }
 
-    .waitlist-input--hero {
-      background: rgba(243, 239, 236, 0.88);
-      border: 1px solid var(--hero-field-border);
-      color: var(--hero-ink);
+    .appstore-badge img {
+      display: block;
+      height: 52px;
+      width: auto;
     }
 
-    .waitlist-input--hero::placeholder {
-      color: rgba(28, 26, 25, 0.52);
+    .appstore-badge:active {
+      transform: translateY(1px);
     }
 
-    .waitlist-input--hero:focus {
-      border-color: var(--hero-ink);
-      background: #f3efec;
-    }
-
-    .waitlist-input--dark {
-      background: var(--bg-page);
-      border: 1px solid var(--line-pill);
-      color: var(--ink-strong);
-    }
-
-    .waitlist-input--dark::placeholder {
-      color: var(--ink-muted);
-    }
-
-    .waitlist-input--dark:focus {
-      border-color: var(--peach);
+    .appstore-badge:focus-visible {
+      outline: 2px solid var(--peach);
+      outline-offset: 4px;
     }
 
     .btn-orange {
@@ -1587,14 +1572,6 @@
       background-color: var(--accent-hover);
     }
 
-    .waitlist-banner {
-      margin-top: 22px;
-      background-color: var(--bg-card);
-      border: 1px solid var(--line-card);
-      border-radius: 14px;
-      padding: 24px 26px;
-    }
-
     .banner-line {
       font-size: 15px;
       font-weight: 500;
@@ -1963,14 +1940,6 @@
         letter-spacing: -1.4px;
       }
 
-      .waitlist-form {
-        flex-direction: column;
-      }
-
-      .waitlist-input,
-      .btn-orange {
-        width: 100%;
-      }
 
       .hero-phone-col {
         width: 100%;
@@ -2076,8 +2045,8 @@
           <span>Dubtap</span>
         </a>
         <div class="header-right">
-          <span class="status-label">Coming soon · iPhone</span>
-          <a href="#waitlist-bottom" class="btn-header">Join waitlist</a>
+          <span class="status-label">Now on the App Store</span>
+          <a href="https://apps.apple.com/us/app/dubtap-what-to-text-her/id6833831199" class="btn-header" data-appstore="header">Get the app</a>
         </div>
       </div>
     </header>
@@ -2094,21 +2063,12 @@
           Tap it twice in any chat and 3 replies you'd actually send drop in at the top of the screen. No keyboard to install.
         </p>
 
-        <form class="waitlist-form" data-waitlist-form novalidate data-source="/">
-          <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
-          <input
-            type="email" name="email" autocomplete="email"
-            class="waitlist-input waitlist-input--hero"
-            placeholder="you@example.com"
-            aria-label="Email address"
-            required
-          />
-          <button type="submit" class="btn-orange">Get my 7 days free</button>
-          <div class="form-feedback hero-feedback" role="status" aria-live="polite"></div>
-        </form>
+        <div class="appstore-cta">
+          <a class="appstore-badge" href="https://apps.apple.com/us/app/dubtap-what-to-text-her/id6833831199" data-appstore="hero" aria-label="Download Dubtap on the App Store"><img src="/assets/app-store-badge.svg" alt="Download on the App Store" width="156" height="52" /></a>
+        </div>
 
         <p class="legal-note hero-legal">
-          You redeem the code in the App Store. Apple asks for a payment method on your Apple ID to start a free trial; cancel before day 7 and you pay nothing. One code per person. We only email you about Dubtap's launch. <a href="/privacy/">Privacy</a>
+          Free to download. The yearly plan starts with a 7-day free trial; cancel before day 7 and you pay nothing. <a href="/privacy/">Privacy</a>
         </p>
       </div>
 
@@ -2176,7 +2136,6 @@
 
       <figure class="how-demo reveal-item" data-reveal-delay="0">
         <video autoplay muted loop playsinline preload="metadata" width="960" height="600" poster="assets/dubtap-double-tap-poster.jpg?v=2" aria-label="Double-tap the back of the iPhone, then 3 replies drop in from the top of the screen"><source src="assets/dubtap-double-tap.mp4?v=2" type="video/mp4"></video>
-        <figcaption>Tap the back of your iPhone twice. Replies drop in from the top of the screen.</figcaption>
       </figure>
 
       <div class="how-grid">
@@ -2184,7 +2143,7 @@
           <div class="step-card reveal-item" data-reveal-delay="0">
             <span class="step-pill">1</span>
             <h3 class="step-title">Turn on Back Tap once</h3>
-            <p class="step-text">It's built into every iPhone. About a minute, one time only.</p>
+            <p class="step-text">About a minute, one time only.</p>
           </div>
 
           <div class="step-card reveal-item" data-reveal-delay="100">
@@ -2554,7 +2513,7 @@
   <section class="section-pricing" id="pricing">
     <div class="container">
       <span class="kicker">Pricing, simple</span>
-      <h2 class="section-title">Pick a plan. The waitlist code covers the first 7 days.</h2>
+      <h2 class="section-title">Pick a plan. Yearly starts with 7 days free.</h2>
 
       <div class="pricing-grid">
         <div class="plan-card">
@@ -2571,7 +2530,7 @@
           <div class="plan-body">
             <h3 class="plan-name">Yearly</h3>
             <div class="plan-price">$59.99</div>
-            <p class="plan-note">then $59.99 every year · 7 days free with your waitlist code. Auto-renewing; cancel anytime in Settings.</p>
+            <p class="plan-note">7 days free, then $59.99 every year. Auto-renewing; cancel anytime in Settings.</p>
             <ul class="plan-list">
               <li>
                 <svg class="plan-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polyline points="9 12 11 14 15 10"/></svg>
@@ -2590,7 +2549,7 @@
                 <span>Cancel anytime in Settings</span>
               </li>
             </ul>
-            <a href="#waitlist-bottom" class="plan-btn plan-btn--dark">Get 7 days free</a>
+            <a href="https://apps.apple.com/us/app/dubtap-what-to-text-her/id6833831199" class="plan-btn plan-btn--dark" data-appstore="plan-yearly">Start 7 days free</a>
           </div>
         </div>
 
@@ -2608,7 +2567,7 @@
           <div class="plan-body">
             <h3 class="plan-name">Monthly</h3>
             <div class="plan-price">$12.99</div>
-            <p class="plan-note">then $12.99 every month · 7 days free with your waitlist code. Auto-renewing; cancel anytime in Settings.</p>
+            <p class="plan-note">$12.99 every month. Auto-renewing; cancel anytime in Settings.</p>
             <ul class="plan-list">
               <li>
                 <svg class="plan-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polyline points="9 12 11 14 15 10"/></svg>
@@ -2623,34 +2582,16 @@
                 <span>Lessons and reply explanations included</span>
               </li>
             </ul>
-            <a href="#waitlist-bottom" class="plan-btn plan-btn--orange">Get 7 days free</a>
+            <a href="https://apps.apple.com/us/app/dubtap-what-to-text-her/id6833831199" class="plan-btn plan-btn--orange" data-appstore="plan-monthly">Get Dubtap</a>
           </div>
         </div>
       </div>
 
-      <div class="waitlist-banner">
-        <p class="banner-line">Join the waitlist before Dec 10 and your code gives you <span class="hl-peach">7 days free</span> on either plan.</p>
-        <form class="waitlist-form" data-waitlist-form novalidate data-source="/#pricing">
-          <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
-          <input
-            type="email" name="email" autocomplete="email"
-            class="waitlist-input waitlist-input--dark"
-            placeholder="you@example.com"
-            aria-label="Email address"
-            required
-          />
-          <button type="submit" class="btn-orange">Get my 7 days free</button>
-          <div class="form-feedback dark-feedback" role="status" aria-live="polite"></div>
-        </form>
-        <p class="legal-note dark-legal">
-          You redeem the code in the App Store. Apple asks for a payment method on your Apple ID to start a free trial; cancel before day 7 and you pay nothing. One code per person. We only email you about Dubtap's launch. <a href="/privacy/">Privacy</a>
-        </p>
-      </div>
     </div>
   </section>
 
   <!-- CLOSING CTA -->
-  <section class="section-closing" id="waitlist-bottom">
+  <section class="section-closing" id="download">
     <img
       src="assets/home/juice-0.jpg"
       alt="illustration: mid-century American realist landscape oil painting of a quiet open field at dusk under a pale warm sand sky, distant line of trees and an old windmill on the horizon, warm copper and burnt copper earth, loose visible brushstrokes, matte light, no people"
@@ -2676,21 +2617,12 @@
 
         <p class="closing-sub">Three replies. Inside the chat. Nothing to screenshot or upload yourself.</p>
 
-        <form class="waitlist-form" data-waitlist-form novalidate data-source="/#closing">
-          <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
-          <input
-            type="email" name="email" autocomplete="email"
-            class="waitlist-input waitlist-input--dark"
-            placeholder="you@example.com"
-            aria-label="Email address"
-            required
-          />
-          <button type="submit" class="btn-orange">Get my 7 days free</button>
-          <div class="form-feedback dark-feedback" role="status" aria-live="polite"></div>
-        </form>
+        <div class="appstore-cta">
+          <a class="appstore-badge" href="https://apps.apple.com/us/app/dubtap-what-to-text-her/id6833831199" data-appstore="closing" aria-label="Download Dubtap on the App Store"><img src="/assets/app-store-badge.svg" alt="Download on the App Store" width="156" height="52" /></a>
+        </div>
 
         <p class="legal-note dark-legal">
-          You redeem the code in the App Store. Apple asks for a payment method on your Apple ID to start a free trial; cancel before day 7 and you pay nothing. One code per person. We only email you about Dubtap's launch. <a href="/privacy/">Privacy</a>
+          Free to download. The yearly plan starts with a 7-day free trial; cancel before day 7 and you pay nothing. <a href="/privacy/">Privacy</a>
         </p>
       </div>
     </div>
@@ -2746,7 +2678,7 @@
             </svg>
             <span>Dubtap</span>
           </a>
-          <p class="footer-desc">Dubtap helps you text back. Knock twice on the back of your iPhone and three replies drop in at the top of the screen.</p>
+          <p class="footer-desc">Dubtap helps you text back.</p>
         </div>
 
         <div>
@@ -2754,7 +2686,7 @@
           <ul class="footer-links">
             <li><a href="#how-it-works">How it works</a></li>
             <li><a href="#pricing">Pricing</a></li>
-            <li><a href="#waitlist-bottom">Join waitlist</a></li>
+            <li><a href="https://apps.apple.com/us/app/dubtap-what-to-text-her/id6833831199" data-appstore="footer">Download on the App Store</a></li>
           </ul>
         </div>
 
@@ -2900,41 +2832,10 @@
           });
         }
 
-        // Waitlist forms (same endpoint as /assets/waitlist.js)
-        var WL_URL = 'https://ebwnfjtywielivkejkxc.supabase.co/rest/v1/waitlist';
-        var WL_KEY = 'sb_publishable_jrQMW7zH_326XezlhpBblw_vG7_lMAh';
-        var forms = document.querySelectorAll('[data-waitlist-form]');
-        forms.forEach(function (form) {
-          form.addEventListener('submit', function (e) {
-            e.preventDefault();
-            var input = form.querySelector('input[type="email"]');
-            var feedback = form.querySelector('.form-feedback');
-            var trap = form.querySelector('[name="website"]');
-            var btn = form.querySelector('button');
-            if (!input || !feedback) return;
-            if (trap && trap.value) return;
-            var val = (input.value || '').trim();
-            feedback.classList.add('is-visible');
-            if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)) {
-              feedback.textContent = 'Enter a valid email address to get your 7-day code.';
-              input.focus();
-              return;
-            }
-            var label = btn.textContent; btn.disabled = true; btn.textContent = 'Joining…';
-            fetch(WL_URL, {
-              method: 'POST',
-              headers: { 'apikey': WL_KEY, 'Authorization': 'Bearer ' + WL_KEY, 'Content-Type': 'application/json', 'Prefer': 'return=minimal' },
-              body: JSON.stringify({ email: val, source: (form.getAttribute('data-source') || location.pathname).slice(0, 100),
-                referrer: (document.referrer || '').slice(0, 300), locale: (navigator.language || '').slice(0, 20) })
-            }).then(function (r) {
-              if (!(r.ok || r.status === 409)) throw new Error(r.status);
-              feedback.textContent = r.status === 409 ? "You're already on the list. We'll email your code at launch." : "You're on the list. We'll email your 7-day free code when Dubtap launches.";
-              input.value = ''; btn.textContent = label;
-              if (window.gtag) gtag('event', 'join_waitlist', { source: form.getAttribute('data-source') || '/' });
-            }).catch(function () {
-              feedback.textContent = 'Something went wrong. Please try again, or email support@dubtap.app.';
-              btn.disabled = false; btn.textContent = label;
-            });
+        // App Store links: count clicks by placement
+        document.querySelectorAll('[data-appstore]').forEach(function (a) {
+          a.addEventListener('click', function () {
+            if (window.gtag) gtag('event', 'app_store_click', { source: a.getAttribute('data-appstore') || '/' });
           });
         });
       } catch (err) {
