@@ -22,8 +22,8 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Dubtap", "alternateName": "Dubtap：怎麼回她", "url": "https://dubtap.app/zh-hant/", "downloadUrl": "https://apps.apple.com/us/app/dubtap-what-to-text-her/id6833831199", "installUrl": "https://apps.apple.com/us/app/dubtap-what-to-text-her/id6833831199", "applicationCategory": "LifestyleApplication", "operatingSystem": "iOS 14 or later", "description": "iPhone 上的 AI 回覆助手。在任何聊天裡輕點兩下 iPhone 背面，得到 3 則回覆，並看懂她這則訊息的意思。不用安裝鍵盤。", "image": "https://dubtap.app/assets/og.jpg", "screenshot": "https://dubtap.app/assets/reply.jpg", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "下載不收費。年度訂閱含 7 天免費試用。"}, "publisher": {"@type": "Organization", "name": "Dubtap", "url": "https://dubtap.app/"}}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Dubtap", "url": "https://dubtap.app/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Dubtap", "alternateName": "Dubtap：怎麼回她", "url": "https://dubtap.app/zh-hant/", "downloadUrl": "https://apps.apple.com/us/app/dubtap-what-to-text-her/id6833831199", "installUrl": "https://apps.apple.com/us/app/dubtap-what-to-text-her/id6833831199", "applicationCategory": "LifestyleApplication", "operatingSystem": "iOS 14 or later", "description": "iPhone 上的 AI 回覆助手。在任何聊天裡輕點兩下 iPhone 背面，得到 3 則回覆，並看懂她這則訊息的意思。不用安裝鍵盤。", "image": "https://dubtap.app/assets/og.jpg", "screenshot": "https://dubtap.app/assets/reply.jpg", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "下載不收費。年度訂閱含 7 天免費試用。"}, "publisher": {"@type": "Organization", "@id": "https://dubtap.app/#org", "name": "Dubtap", "legalName": "Avalon Studio LLC", "url": "https://dubtap.app/", "logo": "https://dubtap.app/apple-touch-icon.png", "address": {"@type": "PostalAddress", "streetAddress": "1209 Mountain Road Pl NE, Ste R", "addressLocality": "Albuquerque", "addressRegion": "NM", "postalCode": "87110", "addressCountry": "US"}, "sameAs": ["https://apps.apple.com/us/app/dubtap-what-to-text-her/id6833831199"]}, "@id": "https://dubtap.app/#app", "sameAs": ["https://apps.apple.com/us/app/dubtap-what-to-text-her/id6833831199"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Dubtap", "url": "https://dubtap.app/", "@id": "https://dubtap.app/#website", "alternateName": ["Dubtap app", "dubtap.app"], "publisher": {"@id": "https://dubtap.app/#org"}}</script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -351,7 +351,24 @@
       display: block;
     }
 
+    .hero-h1 {
+      margin: 0;
+    }
+
+    .about-dubtap {
+      padding-top: 96px;
+    }
+
+    .about-dubtap p {
+      max-width: 680px;
+      margin-top: 18px;
+      font-size: 17px;
+      line-height: 1.6;
+      color: var(--ink-body);
+    }
+
     .hero-headline {
+      display: block;
       font-family: var(--font-display);
       font-size: 78px;
       line-height: 76px;
@@ -2064,12 +2081,12 @@
 
     <div class="container hero-grid">
       <div class="hero-copy">
-        <span class="hero-kicker">敲兩下。</span>
-        <h1 class="hero-headline">
+        <h1 class="hero-h1"><span class="hero-kicker">Dubtap · 敲兩下。</span>
+        <span class="hero-headline">
           <span class="hero-line-wrap"><span class="hero-line">你的祕密武器</span></span>
           <span class="hero-line-wrap"><span class="hero-line">就藏在 iPhone</span></span>
           <span class="hero-line-wrap"><span class="hero-line">背面。</span></span>
-        </h1>
+        </span></h1>
         <p class="hero-subline">
           在任何聊天裡輕點兩下手機背面，螢幕頂部就會跳出 3 則你真的會傳的回覆。不用安裝鍵盤。
         </p>
@@ -2636,6 +2653,14 @@
           下載不收費。年度方案含 7 天免費試用；第 7 天前取消，不會被收費。<a href="/zh-hant/privacy/">隱私權政策</a>
         </p>
       </div>
+    </div>
+  </section>
+
+  <section class="about-dubtap" id="what-is-dubtap">
+    <div class="container">
+      <h2 class="section-title">Dubtap 是什麼？</h2>
+      <p>Dubtap 是一款 iPhone App，幫你想好怎麼回她。在任何聊天裡輕點兩下手機背面，螢幕頂部就會跳出 3 則回覆，並告訴你她這句話大概是什麼意思。</p>
+      <p>Dubtap 裡還有每堂 3 分鐘的聊天課和每週教練報告，讓你自己越來越會聊。由 Avalon Studio LLC 開發，適合 18 歲以上的成年人。</p>
     </div>
   </section>
 

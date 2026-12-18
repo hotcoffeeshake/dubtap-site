@@ -22,8 +22,8 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Dubtap", "alternateName": "Dubtap: What to Text Her", "url": "https://dubtap.app/", "downloadUrl": "https://apps.apple.com/us/app/dubtap-what-to-text-her/id6833831199", "installUrl": "https://apps.apple.com/us/app/dubtap-what-to-text-her/id6833831199", "applicationCategory": "LifestyleApplication", "operatingSystem": "iOS 14 or later", "description": "AI texting assistant for iPhone. Double-tap the back of your iPhone in any chat to get 3 replies and what her message means. No keyboard to install.", "image": "https://dubtap.app/assets/og.jpg", "screenshot": "https://dubtap.app/assets/reply.jpg", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free download. Subscription with 7-day free trial on the yearly plan."}, "publisher": {"@type": "Organization", "name": "Dubtap", "url": "https://dubtap.app/"}}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Dubtap", "url": "https://dubtap.app/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Dubtap", "alternateName": "Dubtap: What to Text Her", "url": "https://dubtap.app/", "downloadUrl": "https://apps.apple.com/us/app/dubtap-what-to-text-her/id6833831199", "installUrl": "https://apps.apple.com/us/app/dubtap-what-to-text-her/id6833831199", "applicationCategory": "LifestyleApplication", "operatingSystem": "iOS 14 or later", "description": "AI texting assistant for iPhone. Double-tap the back of your iPhone in any chat to get 3 replies and what her message means. No keyboard to install.", "image": "https://dubtap.app/assets/og.jpg", "screenshot": "https://dubtap.app/assets/reply.jpg", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free download. Subscription with 7-day free trial on the yearly plan."}, "publisher": {"@type": "Organization", "@id": "https://dubtap.app/#org", "name": "Dubtap", "legalName": "Avalon Studio LLC", "url": "https://dubtap.app/", "logo": "https://dubtap.app/apple-touch-icon.png", "address": {"@type": "PostalAddress", "streetAddress": "1209 Mountain Road Pl NE, Ste R", "addressLocality": "Albuquerque", "addressRegion": "NM", "postalCode": "87110", "addressCountry": "US"}, "sameAs": ["https://apps.apple.com/us/app/dubtap-what-to-text-her/id6833831199"]}, "@id": "https://dubtap.app/#app", "sameAs": ["https://apps.apple.com/us/app/dubtap-what-to-text-her/id6833831199"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Dubtap", "url": "https://dubtap.app/", "@id": "https://dubtap.app/#website", "alternateName": ["Dubtap app", "dubtap.app"], "publisher": {"@id": "https://dubtap.app/#org"}}</script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -351,7 +351,24 @@
       display: block;
     }
 
+    .hero-h1 {
+      margin: 0;
+    }
+
+    .about-dubtap {
+      padding-top: 96px;
+    }
+
+    .about-dubtap p {
+      max-width: 680px;
+      margin-top: 18px;
+      font-size: 17px;
+      line-height: 1.6;
+      color: var(--ink-body);
+    }
+
     .hero-headline {
+      display: block;
       font-family: var(--font-display);
       font-size: 78px;
       line-height: 76px;
@@ -2060,12 +2077,12 @@
 
     <div class="container hero-grid">
       <div class="hero-copy">
-        <span class="hero-kicker">Knock twice.</span>
-        <h1 class="hero-headline">
+        <h1 class="hero-h1"><span class="hero-kicker">Dubtap · Knock twice.</span>
+        <span class="hero-headline">
           <span class="hero-line-wrap"><span class="hero-line">Your secret</span></span>
           <span class="hero-line-wrap"><span class="hero-line">weapon is on</span></span>
           <span class="hero-line-wrap"><span class="hero-line">the back of your iPhone.</span></span>
-        </h1>
+        </span></h1>
         <p class="hero-subline">
           Tap it twice in any chat and 3 replies you'd actually send drop in at the top of the screen. No keyboard to install.
         </p>
@@ -2632,6 +2649,14 @@
           Free to download. The yearly plan starts with a 7-day free trial; cancel before day 7 and you pay nothing. <a href="/privacy/">Privacy</a>
         </p>
       </div>
+    </div>
+  </section>
+
+  <section class="about-dubtap" id="what-is-dubtap">
+    <div class="container">
+      <h2 class="section-title">What is Dubtap?</h2>
+      <p>Dubtap is an iPhone app that helps you know what to text her. Double-tap the back of your iPhone in any chat, and 3 replies drop in at the top of the screen, with a note on what her message probably means.</p>
+      <p>Dubtap also has 3-minute texting lessons and a weekly coach report, so you get better at it yourself. It's made by Avalon Studio LLC, for adults 18 and over.</p>
     </div>
   </section>
 
